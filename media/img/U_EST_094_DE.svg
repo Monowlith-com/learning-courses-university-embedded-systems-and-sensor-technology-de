@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Unsicherheitsbilanz und Erweiterungsfaktor" xml:lang="de"> <title>Unsicherheitsbilanz und Erweiterungsfaktor</title> <desc>Drei Eingangsbeiträge von 0,08, 0,06 und 0,03 Ausgabeeinheiten als Balken; daneben quadratische Summenbildung zu uc gleich 0,1044 und Multiplikation mit k gleich 2 zu U gleich 0,2088.</desc>
+  
+
+<rect width="960" height="600" fill="white"/>
+<text x="35.0" y="49.0" fill="#1b2936" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="700" text-anchor="start">Unsicherheitsbilanz und Erweiterungsfaktor</text>
+<text x="35.0" y="84.0" fill="#4d6472" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Unkorrelierte Beiträge, in derselben Ausgabeeinheit</text>
+<line x1="35.0" y1="102.0" x2="925.0" y2="102.0" stroke="#d9e2e8" stroke-width="2"/>
+<rect x="38" y="135" width="532" height="401" rx="11" fill="#f3f7fb" stroke="#d9e2e8" stroke-width="1.5"/>
+<text x="55.0" y="165.0" fill="#1b2936" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">Standardunsicherheitsbeiträge</text>
+<text x="67.0" y="208.0" fill="#1b2936" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">2u(x)</text>
+<rect x="158" y="184" width="370" height="41" rx="5" fill="#edf1f5" stroke="#d9e2e8" stroke-width="0"/>
+<rect x="158" y="184" width="296.0" height="41" rx="5" fill="#285eac" stroke="#285eac" stroke-width="0"/>
+<text x="530.0" y="212.0" fill="#1b2936" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="end">0.08</text>
+<text x="67.0" y="302.0" fill="#1b2936" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">u(b)</text>
+<rect x="158" y="278" width="370" height="41" rx="5" fill="#edf1f5" stroke="#d9e2e8" stroke-width="0"/>
+<rect x="158" y="278" width="221.99999999999997" height="41" rx="5" fill="#096d69" stroke="#096d69" stroke-width="0"/>
+<text x="530.0" y="306.0" fill="#1b2936" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="end">0.06</text>
+<text x="67.0" y="396.0" fill="#1b2936" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">u(corr)</text>
+<rect x="158" y="372" width="370" height="41" rx="5" fill="#edf1f5" stroke="#d9e2e8" stroke-width="0"/>
+<rect x="158" y="372" width="110.99999999999999" height="41" rx="5" fill="#ba6425" stroke="#ba6425" stroke-width="0"/>
+<text x="530.0" y="400.0" fill="#1b2936" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="end">0.03</text>
+<text x="70.0" y="511.0" fill="#4d6472" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Werte in Ausgabeeinheiten</text>
+<rect x="597" y="135" width="328" height="401" rx="11" fill="#f3f7fb" stroke="#d9e2e8" stroke-width="1.5"/>
+<text x="614.0" y="165.0" fill="#1b2936" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">Fortpflanzung</text>
+<text x="624.0" y="215.0" fill="#1b2936" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start">uc = √(0.08² + 0.06² + 0.03²)</text>
+<rect x="622" y="236" width="274" height="75" rx="9" fill="white" stroke="#285eac" stroke-width="1.5"/>
+<text x="760.0" y="281.0" fill="#285eac" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">uc = 0.1044</text>
+<text x="761.0" y="353.0" fill="#1b2936" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">k = 2</text>
+<line x1="760.0" y1="366.0" x2="760.0" y2="398.0" stroke="#096d69" stroke-width="3"/>
+<path d="M 754 390 L 760 401 L 766 390" stroke="#096d69" fill="none" stroke-width="3"/>
+<rect x="622" y="412" width="274" height="73" rx="9" fill="#e7f3ef" stroke="#096d69" stroke-width="1.5"/>
+<text x="760.0" y="455.0" fill="#096d69" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">U = 0.2088</text>
+<text x="47.0" y="572.0" fill="#4d6472" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Voraussetzung: keine Korrelation; k ist begründet anzugeben.</text>
+</svg>

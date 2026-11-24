@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Messaufbau und Nachweiskette" xml:lang="de"> <title>Messaufbau und Nachweiskette</title> <desc>Blockkette Prüfling, Messstelle, Instrument, Rohwerte, Auswertung; daneben fünf Werte und Mittelwert.</desc>
+  
+
+<rect width="960" height="600" fill="white"/>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif}.title{font-size:26px;font-weight:700;fill:#192c42}.sub{font-size:16px;fill:#54677a}.body{font-size:18px;fill:#192c42}.small{font-size:15px;fill:#54677a}.val{font-size:22px;fill:#235f92;font-weight:700}.white{font-size:18px;fill:white;font-weight:700}</style>
+<text x="42" y="59" class="title">Messaufbau und Nachweiskette</text>
+<line x1="42" y1="81" x2="917" y2="81" stroke="#d8e1e8" stroke-width="2"/>
+<text x="42" y="108" class="sub">Frei erfundene Lehrdaten – keine reale Messung oder Produktfreigabe</text>
+<rect x="42" y="154" width="166" height="75" rx="8" fill="#eaf2f7" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="125" y="185" class="body" text-anchor="middle">Prüfling</text>
+<text x="125" y="207" class="small" text-anchor="middle">3.3 V</text>
+<text x="215" y="195" class="val" text-anchor="middle">→</text>
+<rect x="224" y="154" width="166" height="75" rx="8" fill="#eaf2f7" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="307" y="185" class="body" text-anchor="middle">Messpunkt</text>
+<text x="307" y="207" class="small" text-anchor="middle">REF</text>
+<text x="397" y="195" class="val" text-anchor="middle">→</text>
+<rect x="406" y="154" width="166" height="75" rx="8" fill="#eaf2f7" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="489" y="185" class="body" text-anchor="middle">Instrument</text>
+<text x="489" y="207" class="small" text-anchor="middle">V</text>
+<text x="579" y="195" class="val" text-anchor="middle">→</text>
+<rect x="588" y="154" width="166" height="75" rx="8" fill="#eaf2f7" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="671" y="185" class="body" text-anchor="middle">Rohwerte</text>
+<text x="671" y="207" class="small" text-anchor="middle">n = 5</text>
+<text x="761" y="195" class="val" text-anchor="middle">→</text>
+<rect x="770" y="154" width="166" height="75" rx="8" fill="#eaf2f7" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="853" y="185" class="body" text-anchor="middle">Auswertung</text>
+<text x="853" y="207" class="small" text-anchor="middle">mean</text>
+<rect x="48" y="262" width="865" height="245" rx="8" fill="#f5f7fa" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="71" y="301" class="body">Fünf synthetische Spannungswerte (V)</text>
+<rect x="77" y="330" width="143" height="68" rx="8" fill="#fff" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="148" y="372" class="val" text-anchor="middle">1,648</text>
+<rect x="240" y="330" width="143" height="68" rx="8" fill="#fff" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="311" y="372" class="val" text-anchor="middle">1,651</text>
+<rect x="403" y="330" width="143" height="68" rx="8" fill="#fff" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="474" y="372" class="val" text-anchor="middle">1,650</text>
+<rect x="566" y="330" width="143" height="68" rx="8" fill="#fff" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="637" y="372" class="val" text-anchor="middle">1,649</text>
+<rect x="729" y="330" width="143" height="68" rx="8" fill="#fff" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="800" y="372" class="val" text-anchor="middle">1,652</text>
+<text x="76" y="455" class="body">Mittelwert</text>
+<text x="285" y="455" class="val">1,650 V</text>
+<text x="550" y="455" class="body">Stichproben-s</text>
+<text x="737" y="455" class="val">1.581 mV</text>
+<text x="53" y="552" class="sub">Messmethode + Bedingungen + Unsicherheit gehören zum Ergebnis</text>
+</svg>
