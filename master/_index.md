@@ -17,7 +17,7 @@ study_role: "Kurseinstieg"
 categories: ["Bildung/Lernkurse", "Hochschule/Embedded Systems und Sensorik"]
 keywords: ["Embedded Systems", "Sensorik", "Studienweg", "Quellen", "Selbststudium"]
 website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-embedded-systems-de"
+github: "https://github.com/monowlith-com/learning-courses-university-embedded-systems-and-sensor-technology-de"
 license: "CC BY-NC-SA 4.0 International"
 ---
 
