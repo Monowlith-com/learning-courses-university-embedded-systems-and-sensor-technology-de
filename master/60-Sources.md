@@ -2,9 +2,9 @@
 document_id: university_embedded_systems_de:quellenverzeichnis
 series_id: university_embedded_systems_de:_index
 series_part: 134
-document_version: 0.1.4
+document_version: 0.1.5
 created: '2026-11-22'
-updated: '2026-11-27'
+updated: '2026-11-29'
 title: Quellenverzeichnis – Embedded Systems und Sensorik
 author: Stephan Kühn
 document_type: Begleitseite
@@ -83,7 +83,7 @@ Dieses Quellenverzeichnis erfasst die in der vorliegenden Kursfassung tatsächli
 - [Arm – How much stack memory do I need?](https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/how-much-stack-memory-do-i-need-for-my-arm-cortex--m-applications) · Verwendet in: [M11-L1](30-M11-L01.md); Stackbedarf einschließlich Ausnahmen · Zuletzt abgerufen: 2026-11-22
 - [BIPM/JCGM – Guides in Metrology](https://www.bipm.org/en/committees/jc/jcgm/publications) · Verwendet in: [M19-L4](30-M19-L04.md); GUM 2008 und Ergänzung 2026 zu Nichtlinearität · Zuletzt abgerufen: 2026-11-22
 - [BIPM/JCGM – JCGM 100:2008, Guide to the Expression of Uncertainty in Measurement](https://www.bipm.org/en/doi/10.59161/jcgm100-2008e) · Verwendet in: [M26-L3](30-M26-L03.md), [M26-L5](30-M26-L05.md); Regeln für die Bewertung und Angabe von Messunsicherheit; quadratische Kombination nur unter genannten Modellannahmen · Zuletzt abgerufen: 2026-11-22
-- [BIPM/JCGM – VIM 2.39: Calibration](https://jcgm.bipm.org/vim/en/2.39.html) · Verwendet in: [M19-L1](30-M19-L01.md), [M19-L2](30-M19-L02.md); VIM-Definition der Kalibrierung; Kalibrierbedingungen und Aussagegrenzen · Zuletzt abgerufen: 2026-11-22
+- [BIPM/JCGM – VIM 2.39: Calibration](https://jcgm.bipm.org/vim/en/2.39.html) · Verwendet in: [M19-L1](30-M19-L01.md), [M19-L2](30-M19-L02.md); VIM-Definition der Kalibrierung; Kalibrierbedingungen und Aussagegrenzen · Zuletzt abgerufen: 2026-11-22 · [Einführung](10-Introduction.md)
 - [BIPM/JCGM – VIM 2.41: Metrological Traceability](https://jcgm.bipm.org/vim/en/2.41.html) · Verwendet in: [M19-L1](30-M19-L01.md), [M19-L5](30-M19-L05.md); Eigenschaft der metrologischen Rückführung; Beleganforderungen für metrologische Rückführung · Zuletzt abgerufen: 2026-11-22
 - [BIPM/JCGM – VIM 3.11: Adjustment](https://jcgm.bipm.org/vim/en/3.11.html) · Verwendet in: [M19-L1](30-M19-L01.md); Abgrenzung der Justierung · Zuletzt abgerufen: 2026-11-22
 - [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) · Verwendet in: [M5-L4](30-M05-L04.md), [M5-L5](30-M05-L05.md); Klare Schnittstellen, Typsicherheit und kontrollierte Ressourcennutzung; Verträge, Schnittstellen und überprüfbare Ressourcenverwaltung · Zuletzt abgerufen: 2026-11-22
@@ -233,3 +233,15 @@ Dieses Quellenverzeichnis erfasst die in der vorliegenden Kursfassung tatsächli
 ## Grenzen {#S3}
 
 Fachliche Stützung, dauerhafte URL-Erreichbarkeit und Materialrechte sind getrennt zu prüfen. Dieses Verzeichnis ist ein Nachweisinventar, kein Peer Review. [Kursübersicht](20-Overview.md) · [Studienweg](50-Study-Path.md).
+
+## Computer History Museum – 1971: Microprocessor Integrates CPU Function onto a Single Chip {#S4}
+
+- [Computer History Museum – 1971: Microprocessor Integrates CPU Function onto a Single Chip](https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/) · Entwicklung des 4004 und Mikrocontroller · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29
+
+Verwendung: [Einführung](10-Introduction.md)
+
+## NIST – Technical Device Cybersecurity Capabilities Catalog {#S5}
+
+- [NIST – Technical Device Cybersecurity Capabilities Catalog](https://pages.nist.gov/IoT-Device-Cybersecurity-Requirement-Catalogs/technical/) · Geräteidentifikation, Daten- und Schnittstellenschutz, sichere Updates · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29
+
+Verwendung: [Einführung](10-Introduction.md)
